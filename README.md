@@ -1,14 +1,30 @@
-<h3>Fullstack Software Developer | Systems & Mechatronics Engineering Student</h3>
-<br>
-I am a software developer with a strong passion for systems engineering, distributed architectures, and modern software design. Currently in my final year studying Mechanics and Energy at IIS Leopoldo Nobili, my drive to understand how complex systems function "under the hood" has propelled me to independently build deep expertise in software development.
-<br>
-<br>
-I started coding at 16 and created this GitHub account at 17. Over the years, I’ve continuously iterated, built, and refined projects—many of which remain in private repositories. Please note that this GitHub account is strictly dedicated to personal usage, independent research, and study, rather than commercial or professional work.
-<br>
-<br>
-Thank you for visiting, and I hope you enjoy exploring my work!
-<br>
-<br>
+### Junior Software Engineer | Backend, Systems & Engineering Software
 
+Software developer and final-year **Mechanics & Energy** student at IIS Leopoldo Nobili (Reggio Emilia). I enjoy understanding how systems work under the hood—building everything from JavaFX CAD/CAM engineering tools and Spring Boot APIs to custom SQL engines and Vulkan raytracers.
 
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=flat&logo=.net&logoColor=white) ![Blazor](https://img.shields.io/badge/blazor-%235C2D91.svg?style=flat&logo=blazor&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=flat&logo=Electron&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=flat&logo=expo&logoColor=#D04A37) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=flat&logo=javafx&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=flat&logo=Qt&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=flat&logo=spring&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=flat&logo=three.js&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat&logo=Prisma&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=flat&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) 
+Currently open to **Junior Software Engineer / Contratto di Apprendistato** opportunities after graduation.
+
+---
+
+### Featured Projects
+
+* **[CAD/CAM Gear & Engineering Calculator](https://github.com/AmIAFreeMan/MechCalc)** — JavaFX desktop application automating mechanical design calculations (such as allowable gear stress $\sigma$) from user inputs with manual cross-check safeguards.
+* **[Vulkan Raytracer](https://github.com/AmIAFreeMan/BasicVulkanRaytracer)** — Hardware-accelerated raytracer built from scratch using C++ and the Vulkan API.
+* **[Custom SQL Engine](https://github.com/AmIAFreeMan/Custom_SQL)** — Lightweight SQL parser and query execution engine built to explore relational database internals.
+* **[QR Warehouse Inventory](https://github.com/AmIAFreeMan/qr-warehouse-inventory)** — Inventory and stock-tracking system powered by QR code workflows.
+
+---
+
+### Daily Tech Stack
+
+* **Core Languages:** Java, C++, Python, Go, Rust, SQL, JavaScript / TypeScript
+* **Backend & Desktop:** Spring Boot, JavaFX, .NET, Express.js, Django, Laravel, Qt, Electron
+* **Frontend & Mobile:** Next.js, Vue.js, React Native, Expo, Blazor, Three.js
+* **Databases & ORM:** PostgreSQL, MongoDB, Redis, Prisma
+* **DevOps, Cloud & Testing:** Docker, Git, Linux (Fedora), AWS, Azure, Google Cloud, Vercel, Selenium
+
+---
+
+### Contact
+* **LinkedIn:** [www.linkedin.com/in/yan-chizhevskiy-2b2338311](www.linkedin.com/in/yan-chizhevskiy-2b2338311)
+* **Email:** l7739298@gmail.com
