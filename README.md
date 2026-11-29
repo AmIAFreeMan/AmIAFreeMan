@@ -26,5 +26,5 @@ Currently open to **Junior Software Engineer / Contratto di Apprendistato** oppo
 ---
 
 ### Contact
-* **LinkedIn:** [www.linkedin.com/in/yan-chizhevskiy-2b2338311](www.linkedin.com/in/yan-chizhevskiy-2b2338311)
+* **LinkedIn:** www.linkedin.com/in/yan-chizhevskiy-2b2338311
 * **Email:** l7739298@gmail.com
