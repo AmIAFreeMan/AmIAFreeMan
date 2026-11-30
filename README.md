@@ -8,23 +8,24 @@ Currently open to **Junior Software Engineer / Contratto di Apprendistato** oppo
 
 ### Featured Projects
 
-* **[CAD/CAM Gear & Engineering Calculator](https://github.com/AmIAFreeMan/MechCalc)** — JavaFX desktop application automating mechanical design calculations (such as allowable gear stress $\sigma$) from user inputs with manual cross-check safeguards.
-* **[Vulkan Raytracer](https://github.com/AmIAFreeMan/BasicVulkanRaytracer)** — Hardware-accelerated raytracer built from scratch using C++ and the Vulkan API.
-* **[Custom SQL Engine](https://github.com/AmIAFreeMan/Custom_SQL)** — Lightweight SQL parser and query execution engine built to explore relational database internals.
-* **[QR Warehouse Inventory](https://github.com/AmIAFreeMan/qr-warehouse-inventory)** — Inventory and stock-tracking system powered by QR code workflows.
-
+* **[MechCalc → mech-api](https://github.com/AmIAFreeMan/mech-api)** — Mechanical engineering formulas from the *Manuale di Meccanica* (e.g. allowable gear stress $\sigma$), first built as a [JavaFX desktop calculator](https://github.com/AmIAFreeMan/MechCalc) and then rebuilt as a Spring Boot REST API with a persistent database.
+* **[Custom SQL Engine](https://github.com/AmIAFreeMan/custom-sql-engine)** — SQL parser and query execution engine built from scratch in Rust to explore database internals.
+* **[Vulkan Raytracer](https://github.com/AmIAFreeMan/vulkan-raytracer)** — Raytracer built from scratch in C++ with the Vulkan API.
+* **[QR Warehouse Inventory](https://github.com/AmIAFreeMan/qr-warehouse-inventory)** — Inventory and stock-tracking system powered by QR code generation and scanning (TypeScript).
+* **[Go HR Management API](https://github.com/AmIAFreeMan/go-hr-management-api)** — Backend service in Go exploring clean service structure, routing and data handling.
 ---
 
-### Daily Tech Stack
+### Tech Stack
 
-* **Core Languages:** Java, C++, Python, Go, Rust, SQL, JavaScript / TypeScript
-* **Backend & Desktop:** Spring Boot, JavaFX, .NET, Express.js, Django, Laravel, Qt, Electron
-* **Frontend & Mobile:** Next.js, Vue.js, React Native, Expo, Blazor, Three.js
-* **Databases & ORM:** PostgreSQL, MongoDB, Redis, Prisma
-* **DevOps, Cloud & Testing:** Docker, Git, Linux (Fedora), AWS, Azure, Google Cloud, Vercel, Selenium
+* **Backend (strong):** Java/Spring Boot, Go, Rust, Python, Node/Express, Django, .NET, SQL, PostgreSQL, MongoDB, Redis, Prisma
+* **Systems:** C++, Rust, Vulkan
+* **Frontend (working knowledge):** Next.js, Nuxt, Vue.js, Angular
+* **Mobile:** React Native, Expo
+* **DevOps:** Docker, Git, Linux (Fedora), AWS, Azure, Google Cloud
+* **Exposure:** Laravel, Blazor, Electron, JavaFX, Qt
 
 ---
 
 ### Contact
-* **LinkedIn:** www.linkedin.com/in/yan-chizhevskiy-2b2338311
+* **LinkedIn:** https://www.linkedin.com/in/yan-chizhevskiy-2b2338311
 * **Email:** l7739298@gmail.com
